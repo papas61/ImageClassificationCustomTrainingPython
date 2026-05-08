@@ -704,27 +704,6 @@ CrossEntropyLoss
 
 ---
 
-# 📄 License
-
-This project is open-source.
-
-Modify and use freely.
-
----
-
-# ❤️ Credits
-
-Built using:
-
-- PyTorch
-- Torchvision
-- PIL
-- Tkinter
-
-Special thanks to the open-source ML community.
-
----
-
 # 🎯 Summary
 
 This project is a lightweight but powerful custom image classifier with a polished GUI and transfer learning support.
